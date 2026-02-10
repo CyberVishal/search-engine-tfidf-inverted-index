@@ -1,0 +1,1 @@
+Machine learning allows computers to learn from data and make intelligent decisions.

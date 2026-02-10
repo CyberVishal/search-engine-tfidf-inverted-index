@@ -1,0 +1,80 @@
+{
+  "web": [
+    "doc1.txt",
+    "doc3.txt"
+  ],
+  "language": [
+    "doc1.txt"
+  ],
+  "python": [
+    "doc1.txt",
+    "doc3.txt"
+  ],
+  "used": [
+    "doc1.txt"
+  ],
+  "programming": [
+    "doc1.txt"
+  ],
+  "data": [
+    "doc1.txt",
+    "doc2.txt"
+  ],
+  "development": [
+    "doc1.txt",
+    "doc3.txt"
+  ],
+  "science": [
+    "doc1.txt"
+  ],
+  "learning": [
+    "doc1.txt",
+    "doc2.txt"
+  ],
+  "machine": [
+    "doc1.txt",
+    "doc2.txt"
+  ],
+  "popular": [
+    "doc1.txt"
+  ],
+  "learn": [
+    "doc2.txt"
+  ],
+  "decisions": [
+    "doc2.txt"
+  ],
+  "computers": [
+    "doc2.txt"
+  ],
+  "allows": [
+    "doc2.txt"
+  ],
+  "make": [
+    "doc2.txt"
+  ],
+  "intelligent": [
+    "doc2.txt"
+  ],
+  "frontend": [
+    "doc3.txt"
+  ],
+  "includes": [
+    "doc3.txt"
+  ],
+  "technologies": [
+    "doc3.txt"
+  ],
+  "backend": [
+    "doc3.txt"
+  ],
+  "html": [
+    "doc3.txt"
+  ],
+  "css": [
+    "doc3.txt"
+  ],
+  "javascript": [
+    "doc3.txt"
+  ]
+}
